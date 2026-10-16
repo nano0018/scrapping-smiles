@@ -1,0 +1,9 @@
+playwright
+httpx
+python-dotenv
+tenacity
+pandas
+openpyxl
+
+[dev]
+pytest

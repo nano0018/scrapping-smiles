@@ -64,6 +64,14 @@ tests/           # pytest con fixtures desde recon/samples/ (sin red)
 - Dependencias: playwright, httpx, pydantic, python-dotenv, tenacity, pandas, openpyxl.
 - Código y comentarios en español o inglés, pero consistentes. Mensajes al usuario en español.
 
+## Reglas de validación (definidas con el usuario)
+1. **Módulos** (histograma de `/plant/detail/{sid}/layout`): hacia las 11:00 cada módulo debe dar > 0 **o** ser relativamente igual a los demás.
+   Ej. sid 12406770, 2026-10-16 11:05: 302.2, 301.8, 199.9, 319.3 W → planta 1.12 kW (= suma).
+2. **Dispositivos** (`/plant/detail/{sid}/devices`): todos (DTU y micros) con estado de alarma *Normal*; se reporta también la versión de firmware.
+   Fuente: `pvm/api/0/station/select_device_of_tree` (`warn_data.warn == false`, `soft_ver`).
+- Umbral de "relativamente igual" y hora/ventana exactas: pendiente de afinar con datos reales.
+
 ## Pendiente de definir con el usuario
-- ¿Qué significa "validar" cada planta? (qué campos, qué umbrales, qué cuenta como fallo)
-- ¿Qué columnas debe tener el Excel?
+- Columnas del Excel (propuesta, el usuario ya pidió añadir el enlace): `sid`, `nombre`, `enlace`
+  (`https://global.hoymiles.com/website/plant/detail/{sid}/layout`), `alarma_dispositivos_ok`, `firmware_dtu`,
+  `modulos_ok`, potencia por módulo a las 11:00, `potencia_planta_kW` (también a las ~11:00, no la potencia actual), `motivo_fallo`. Confirmar con el usuario.

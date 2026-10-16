@@ -1,0 +1,2109 @@
+1) Inicia sesión a mano en el navegador y pulsa Enter aquí...
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 929, in text
+    content = await self.body()
+              ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 922, in body
+    binary = await self._channel.send(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<2 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 78, in send
+    return await self._connection.wrap_api_call(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 636, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Response.text: Protocol error (Network.getResponseBody): No resource with given identifier found
+Response body is not available for a response that was navigated away from. Read response.body() before triggering any navigation.
+POST 200 https://neapi.hoymiles.com/iam/api/0/user/qlcfg
+POST 200 https://neapi.hoymiles.com/iam/api/1/user/me
+POST 200 https://neapi.hoymiles.com/iam/api/0/res/qmrt
+POST 200 https://neapi.hoymiles.com/iam/api/0/app/myapp
+POST 200 https://neapi.hoymiles.com/iam/api/0/user/agent_bindr
+POST 200 https://neapi.hoymiles.com/iam/api/0/user/agent_bindr
+POST 200 https://neapi.hoymiles.com/pvm/api/0/station_v3/classify_s_a
+POST 200 https://neapi.hoymiles.com/mc/api/0/read/s_c
+POST 200 https://neapi.hoymiles.com/pvm/api/0/station_v3/classify_s_a
+POST 200 https://neapi.hoymiles.com/pvm/api/0/station_v3/count_p_a
+POST 200 https://neapi.hoymiles.com/monitor/api/0/ng/station/flsw
+POST 200 https://neapi.hoymiles.com/pvm/api/0/station/setting_rule
+POST 200 https://neapi.hoymiles.com/pvm/api/0/station/find
+POST 200 https://neapi.hoymiles.com/pvm/api/0/upgrade/compare
+POST 200 https://neapi.hoymiles.com/pvm/api/0/station/get_sd_uri
+POST 200 https://neapi.hoymiles.com/pvm-data/api/0/station/data/count_station_real_data
+POST 200 https://neapi.hoymiles.com/fw/api/0/upg_compare/uc_g_a
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 23, in on_response
+    body = resp.json()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22298, in json
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.json()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 933, in json
+    return json.loads(await self.text())
+                      ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 930, in text
+    return content.decode()
+           ~~~~~~~~~~~~~~^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xfa in position 4201: invalid start byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 930, in text
+    return content.decode()
+           ~~~~~~~~~~~~~~^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xfa in position 4201: invalid start byte
+POST 200 https://neapi.hoymiles.com/eps/api/0/record/stat_a
+POST 200 https://neapi.hoymiles.com/eps/api/0/setting/g_a
+POST 200 https://neapi.hoymiles.com/pvm-data/api/0/station/data_fd/stat_g_a
+Exception in callback wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67
+handle: <Handle wait_for_future.<locals>.resume() at E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py:67>
+Traceback (most recent call last):
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 23, in on_response
+    body = resp.json()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22298, in json
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.json()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 933, in json
+    return json.loads(await self.text())
+                      ^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 930, in text
+    return content.decode()
+           ~~~~~~~~~~~~~~^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x9f in position 1023: invalid start byte
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Program Files\Python313\Lib\asyncio\events.py", line 89, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_greenlets.py", line 68, in resume
+    g_self.switch()
+    ~~~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_connection.py", line 552, in _listener_with_error_handler_attached
+    potential_future = listener(params)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 201, in <lambda>
+    lambda params: self._on_response(
+                   ~~~~~~~~~~~~~~~~~^
+        from_channel(params["response"]),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        from_nullable_channel(params.get("page")),
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ),
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_browser_context.py", line 711, in _on_response
+    page.emit(Page.Events.Response, response)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 220, in emit
+    handled = self._call_handlers(event, args, kwargs)
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 196, in _call_handlers
+    self._emit_run(f, args, kwargs)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 81, in _emit_run
+    self.emit("error", exc)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 70, in emit
+    return super().emit(event, *args, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 223, in emit
+    self._emit_handle_potential_error(event, args[0] if args else None)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\base.py", line 181, in _emit_handle_potential_error
+    raise error
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\pyee\asyncio.py", line 79, in _emit_run
+    coro: Any = f(*args, **kwargs)
+                ~^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_impl_to_api_mapping.py", line 140, in wrapper_func
+    return handler(
+        *list(map(lambda a: self.from_maybe_impl(a), args))[:arg_count]
+    )
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 25, in on_response
+    body = resp.text()
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 22382, in text
+    return mapping.from_maybe_impl(self._sync(self._impl_obj.text()))
+                                   ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_network.py", line 930, in text
+    return content.decode()
+           ~~~~~~~~~~~~~~^^
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0x9f in position 1023: invalid start byte
+POST 200 https://neapi.hoymiles.com/pvm/api/0/dev/dtu/gen2dtu_conn_gen3mi_check
+Traceback (most recent call last):
+  File "E:\ProyectosOtros\scrapping-smiles\recon\capture.py", line 43, in <module>
+    page.wait_for_load_state("networkidle")
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\sync_api\_generated.py", line 21296, in wait_for_load_state
+    self._sync(
+    ~~~~~~~~~~^
+        self._impl_obj.wait_for_load_state(
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+            state=state, timeout=to_milliseconds(timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        )
+        ^
+    )
+    ^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_sync_base.py", line 111, in _sync
+    return task.result()
+           ~~~~~~~~~~~^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_page.py", line 584, in wait_for_load_state
+    return await self._main_frame.wait_for_load_state(**locals_to_params(locals()))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_frame.py", line 299, in wait_for_load_state
+    return await self._wait_for_load_state_impl(state, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "E:\ProyectosOtros\scrapping-smiles\.venv\Lib\site-packages\playwright\_impl\_frame.py", line 327, in _wait_for_load_state_impl
+    await waiter.result()
+playwright._impl._errors.TimeoutError: Timeout 30000ms exceeded.

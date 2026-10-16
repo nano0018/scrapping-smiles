@@ -1,0 +1,7 @@
+.env
+.auth/
+.venv/
+__pycache__/
+recon/*.har
+recon/samples/
+*.xlsx
