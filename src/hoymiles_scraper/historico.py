@@ -48,7 +48,7 @@ def process(client, st: dict, hours: list[str], max_dias: int) -> dict:
     sid = st["id"]
     info = client.post("/pvm/api/0/station/find", {"id": sid})
     created = date.fromisoformat(info["create_at"][:10])
-    row = {"sid": sid, "nombre": st["name"], "enlace": config.PLANT_URL.format(sid=sid),
+    row = {"sid": sid, "nombre": st.get("name") or info["name"], "enlace": config.PLANT_URL.format(sid=sid),
            "create_at": created.isoformat()}
     first_any, day, curve, consultados = first_generation_day(client, sid, created, max_dias)
     row["dias_consultados"] = consultados
@@ -85,6 +85,7 @@ def main():
     ap.add_argument("--status", type=int, default=1)
     ap.add_argument("--hours", nargs="+", default=HOURS)
     ap.add_argument("--max-dias", type=int, default=MAX_DIAS)
+    ap.add_argument("--sid", type=int, nargs="+", help="procesar solo estos sid (ignora --status) y actualizar su fila en el Excel")
     ap.add_argument("--limit", type=int, help="solo las N primeras plantas (pruebas)")
     ap.add_argument("--out", default=None)
     ap.add_argument("--nuevo", action="store_true", help="ignora el Excel existente y empieza de cero")
@@ -98,11 +99,15 @@ def main():
         prev = pd.read_excel(out, sheet_name="Plantas")
         rows = prev.astype(object).where(prev.notna(), None).to_dict("records")
         log.info("Reanudando: %d plantas ya procesadas en %s", len(rows), out)
-    done = {r["sid"] for r in rows}
-
     t0, client = time.monotonic(), Client()
-    stations = [s for s in list_stations(client, a.status)[: a.limit] if s["id"] not in done]
-    log.info("%d plantas con status=%d a procesar", len(stations), a.status)
+    if a.sid:  # a mano: se vuelven a procesar aunque ya estén en el Excel, y su fila anterior se sustituye
+        rows = [r for r in rows if r["sid"] not in a.sid]
+        stations = [{"id": s, "name": None} for s in a.sid]
+        log.info("%d plantas indicadas a mano (--sid)", len(stations))
+    else:
+        done = {r["sid"] for r in rows}
+        stations = [s for s in list_stations(client, a.status)[: a.limit] if s["id"] not in done]
+        log.info("%d plantas con status=%d a procesar", len(stations), a.status)
     errors, streak = [], 0
 
     def save():
