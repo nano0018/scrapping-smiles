@@ -38,10 +38,10 @@ Response `data`: `{"page", "page_size", "total", "list": [...]}`; cada item:
 
 | type | total | Hipótesis (verificar con la UI) |
 |---|---|---|
-| 0 | 370 | **sin alarma** (= `status=0`) |
-| 1 | 123 | con alarma |
-| 7 | 17 | por confirmar |
-| 9 | 6 | por confirmar |
+| 0 | 347 | **sin alarma** (= `status=0`; 370 en la captura inicial) |
+| 1 | 143 | con alarma (123 en la captura inicial) |
+| 7 | 20 | **confirmado** (= `status=7`; 17 en la captura inicial). Disjunto de 0 y 1 |
+| 9 | 5 | **confirmado**: fallo concreto «Abnormal grid»; subconjunto de `type=7` |
 | 3, 5 | 0 | por confirmar |
 
 370 + 123 + 17 = 510 = `station_v3/count_p_a` y `classify_s_a` (total de plantas), de ahí la hipótesis. **Confirmar** qué pestaña de la UI dispara cada `type`.
