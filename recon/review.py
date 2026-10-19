@@ -25,6 +25,7 @@ with sync_playwright() as p:
     if not STATE.exists():
         ctx.new_page().goto(config.LOGIN_URL)
         input("Inicia sesión en el navegador y pulsa Enter aquí... ")
+        STATE.parent.mkdir(parents=True, exist_ok=True)
         ctx.storage_state(path=str(STATE))
     for i in range(0, len(df), a.lote):
         for page in ctx.pages:
