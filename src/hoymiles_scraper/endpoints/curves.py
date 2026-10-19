@@ -38,7 +38,10 @@ def modules_power_from(raw: bytes, hhmm: str) -> dict[str, float]:
         i = labels.index(hhmm)
         for port_msg in get(body, 4):
             p = parse(port_msg)
-            sample = parse(get(parse(get(p, 2)[0]), 1)[i])
+            samples = get(parse(get(p, 2)[0]), 1)
+            if i >= len(samples):  # el puerto dejó de reportar antes (lista más corta que las etiquetas)
+                continue
+            sample = parse(samples[i])
             out[f"{mid}:{get(p, 1)[0]}"] = round((get(sample, 3) or [0.0])[0], 1)  # protobuf omite los 0
     if not out:
         raise ValueError(f"sin muestra a las {hhmm}")
