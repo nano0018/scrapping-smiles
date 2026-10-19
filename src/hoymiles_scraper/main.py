@@ -64,6 +64,7 @@ def main():
     ap = argparse.ArgumentParser(description="Valida las plantas sin alarma de Hoymiles y exporta a Excel")
     ap.add_argument("--date", default=DATE)
     ap.add_argument("--hours", nargs="+", default=HOURS)
+    ap.add_argument("--status", type=int, default=0, help="filtro de /website/plant?status=N (0 sin alarma, 7 ...)")
     ap.add_argument("--limit", type=int, help="procesar solo las N primeras plantas (pruebas)")
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
@@ -71,8 +72,8 @@ def main():
     logging.getLogger("httpx").setLevel(logging.WARNING)
 
     t0, client = time.monotonic(), Client()
-    stations = list_stations(client)[: a.limit]
-    log.info("%d plantas sin alarma a procesar", len(stations))
+    stations = list_stations(client, a.status)[: a.limit]
+    log.info("%d plantas con status=%d a procesar", len(stations), a.status)
     rows, errors, streak = [], [], 0
     for i, st in enumerate(stations, 1):
         try:
@@ -95,7 +96,7 @@ def main():
     summary = [("fecha", a.date), ("horas", ", ".join(a.hours)), ("plantas procesadas", len(rows)),
                ("plantas OK", ok), ("plantas con fallo", len(rows) - ok), ("plantas con error", len(errors)),
                ("duración (s)", round(time.monotonic() - t0))]
-    out = Path(a.out or f"hoymiles_{a.date}.xlsx")
+    out = Path(a.out or f"hoymiles_{a.date}{f'_status{a.status}' if a.status else ''}.xlsx")
     to_excel(out, rows, summary, errors)
     for k, v in summary:
         log.info("%s: %s", k, v)
