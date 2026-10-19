@@ -31,6 +31,8 @@ def clear_line():
 def process(client, st: dict, date: str, hours: list[str]) -> dict:
     """Valida una planta y devuelve su fila del Excel. Los errores de red/API se propagan."""
     sid = st["id"]
+    if not st.get("name"):  # sid lanzado a mano (--sid): el nombre no viene del listado
+        st = {**st, "name": client.post("/pvm/api/0/station/find", {"id": sid})["name"]}
     tree = client.post("/pvm/api/0/station/select_device_of_tree", {"id": sid})
     devs = check_devices(tree)
     curve = client.post("/pvm-data/api/0/station/data/count_playback_power_by_day",
@@ -65,6 +67,7 @@ def main():
     ap.add_argument("--date", default=DATE)
     ap.add_argument("--hours", nargs="+", default=HOURS)
     ap.add_argument("--status", type=int, default=0, help="filtro de /website/plant?status=N (0 sin alarma, 7 ...)")
+    ap.add_argument("--sid", type=int, nargs="+", help="procesar solo estos sid (ignora --status); salida en hoymiles_<fecha>_sid.xlsx")
     ap.add_argument("--limit", type=int, help="procesar solo las N primeras plantas (pruebas)")
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
@@ -72,8 +75,12 @@ def main():
     logging.getLogger("httpx").setLevel(logging.WARNING)
 
     t0, client = time.monotonic(), Client()
-    stations = list_stations(client, a.status)[: a.limit]
-    log.info("%d plantas con status=%d a procesar", len(stations), a.status)
+    if a.sid:
+        stations = [{"id": s, "name": None} for s in a.sid]
+        log.info("%d plantas indicadas a mano (--sid)", len(stations))
+    else:
+        stations = list_stations(client, a.status)[: a.limit]
+        log.info("%d plantas con status=%d a procesar", len(stations), a.status)
     rows, errors, streak = [], [], 0
     for i, st in enumerate(stations, 1):
         try:
@@ -96,7 +103,8 @@ def main():
     summary = [("fecha", a.date), ("horas", ", ".join(a.hours)), ("plantas procesadas", len(rows)),
                ("plantas OK", ok), ("plantas con fallo", len(rows) - ok), ("plantas con error", len(errors)),
                ("duración (s)", round(time.monotonic() - t0))]
-    out = Path(a.out or f"hoymiles_{a.date}{f'_status{a.status}' if a.status else ''}.xlsx")
+    suffix = "_sid" if a.sid else f"_status{a.status}" if a.status else ""
+    out = Path(a.out or f"hoymiles_{a.date}{suffix}.xlsx")
     to_excel(out, rows, summary, errors)
     for k, v in summary:
         log.info("%s: %s", k, v)
